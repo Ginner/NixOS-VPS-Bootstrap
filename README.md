@@ -31,8 +31,12 @@ Follow the guide [here](https://wiki.nixos.org/wiki/Install_NixOS_on_Hetzner_Clo
 
 On github go to your host-specific, private(?) repo:
 _Settings → Deploy keys → Add deploy key_
-**title**: <hostname> deploy key
-Key: Paste the content of `id_ed25519_deploy.pub`
+<dl>
+     <dt>Title</dt>
+     <dd><hostname> deploy key</dd>
+     <dt>Key</dt>
+     <dd>Paste the content of `id_ed25519_deploy.pub`</dd>
+</dl>
 
 Back on the VPS, verify access: `ssh -T git@github.com`
 
