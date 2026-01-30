@@ -12,7 +12,8 @@
 
   outputs = { self, nixpkgs, agenix, ... }: {
     nixosConfigurations = {
-      icarus = nixpkgs.lib.nixosSystem {
+      # Remember to update the hostname here:
+      ICARUS = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
         modules = [
           agenix.nixosModules.default

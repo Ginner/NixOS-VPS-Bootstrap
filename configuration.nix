@@ -62,7 +62,7 @@
   # SSH port - Important
   networking.firewall.allowedTCPPorts = [ 22 ];
 
-  networking.hostName = "hostname";
+  networking.hostName = "ICARUS";
 
   system.stateVersion = "25.05";
 }
